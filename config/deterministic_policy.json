@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "status": "SIMULATION_ONLY",
+  "high_risk_threshold": 95.0,
+  "amount_average_multiplier": 3.0,
+  "amount_maximum_multiplier": 2.0,
+  "hourly_velocity_threshold": 5,
+  "minimum_history": 5
+}
