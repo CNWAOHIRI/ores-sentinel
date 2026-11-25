@@ -1,0 +1,17 @@
+{
+  "transactions": 590540.0,
+  "unique_proxy_entities": 13490.0,
+  "identifiable_transactions": 581607.0,
+  "missing_entity": 8933.0,
+  "no_prior_history": 22423.0,
+  "history_5_plus": 535924.0,
+  "history_20_plus": 478990.0,
+  "history_100_plus": 381656.0,
+  "new_product_transactions": 7677.0,
+  "new_hour_transactions": 66457.0,
+  "average_history_count": 1235.82,
+  "maximum_history_count": 14890.0,
+  "invalid_records": 0,
+  "elapsed_seconds": 1.13,
+  "status": "DEVELOPMENT_ONLY"
+}

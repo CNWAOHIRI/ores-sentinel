@@ -1,0 +1,18 @@
+{
+  "status": "EXPLORATORY_PILOT_ONLY",
+  "architecture": "PURE_DETERMINISTIC",
+  "sample_size": 30,
+  "human_reviews": 10,
+  "genuine_fraud_retained": 7,
+  "additional_fraud_missed": 4,
+  "false_alerts_eliminated": 16,
+  "fraud_retention": 0.6363636363636364,
+  "false_alert_reduction": 0.8421052631578947,
+  "workload_reduction": 0.6666666666666666,
+  "additional_missed_fraud_value": 583.625,
+  "estimated_incremental_benefit_before_agent_cost": -48.537499999999966,
+  "average_investigation_seconds": 0.06722717903273102,
+  "execution_errors": 0,
+  "llm_calls": 0,
+  "total_elapsed_seconds": 2.0199
+}

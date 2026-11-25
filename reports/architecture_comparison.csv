@@ -1,0 +1,7 @@
+architecture,cases,human_reviews,fraud_retained,false_alerts_retained,fraud_missed,false_alerts_eliminated,fraud_retention_pct,false_alert_reduction_pct,workload_reduction_pct,precision_pct,missed_fraud_value,agent_investigations,estimated_agent_seconds,estimated_net_benefit,incremental_benefit
+A_Primary_ML,30,30,11,19,0,0,100.0,0.0,0.0,36.67,0.0,0,0.0,2189.79,0.0
+B1_Statistical_Dual_ML,30,25,10,15,1,4,90.91,21.05,16.67,40.0,147.55,0,0.0,2176.51,-13.29
+B2_Financial_Dual_ML,30,30,11,19,0,0,100.0,0.0,0.0,36.67,0.0,0,0.0,2189.79,0.0
+C_Agentic,30,25,11,14,0,5,100.0,26.32,16.67,44.0,0.0,30,508.75,2289.79,100.0
+D1_Statistical_Hybrid,30,28,11,17,0,2,100.0,10.53,6.67,39.29,0.0,5,85.53,2229.79,40.0
+D2_Financial_Hybrid,30,30,11,19,0,0,100.0,0.0,0.0,36.67,0.0,0,0.0,2189.79,0.0

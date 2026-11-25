@@ -1,0 +1,23 @@
+{
+  "status": "EXPLORATORY_PILOT_ONLY",
+  "dataset": "chronological_validation",
+  "sample_size": 30,
+  "baseline_fraud_alerts": 11,
+  "baseline_false_alerts": 19,
+  "agent_escalations": 25,
+  "agent_monitor_recommendations": 5,
+  "genuine_fraud_retained": 11,
+  "false_alerts_retained": 14,
+  "additional_fraud_missed": 0,
+  "false_alerts_eliminated": 5,
+  "fraud_retention": 1.0,
+  "false_alert_reduction": 0.2631578947368421,
+  "precision": 0.44,
+  "workload_reduction": 0.16666666666666666,
+  "additional_missed_fraud_value": 0.0,
+  "estimated_incremental_benefit_before_agent_cost": 100.0,
+  "average_investigation_seconds": 12.176666666666668,
+  "verification_failures": 2,
+  "execution_errors": 0,
+  "total_elapsed_seconds": 367.16
+}

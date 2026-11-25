@@ -1,0 +1,24 @@
+{
+  "status": "DEVELOPMENT_ONLY",
+  "transactions": 590540,
+  "training_records_with_entity": 406858,
+  "conditions": 20,
+  "thresholds": {
+    "count_1m": 2,
+    "count_10m": 4.0,
+    "count_1h": 6.0,
+    "count_24h": 184.0,
+    "count_7d": 949.0,
+    "repeated_amount_1m": 2,
+    "repeated_amount_10m": 2.0,
+    "repeated_amount_1h": 3.0,
+    "spend_10m": 1712.2063999999932,
+    "spend_1h": 3837.1576000000073,
+    "spend_24h": 30223.260000000155,
+    "frequency_acceleration": 10.0,
+    "spending_acceleration": 4071.0,
+    "products_10m": 2,
+    "products_1h": 3.0
+  },
+  "elapsed_seconds": 0.43
+}

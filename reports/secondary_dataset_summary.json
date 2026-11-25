@@ -1,0 +1,42 @@
+{
+  "secondary_training_records": 10990,
+  "genuine_fraud": 5147,
+  "false_alerts": 5843,
+  "fraud_rate": 0.46833484986351226,
+  "primary_threshold": 0.7,
+  "training_windows": [
+    {
+      "fold": 1,
+      "training_records": 177162,
+      "scored_records": 59054,
+      "flagged_records": 2511,
+      "genuine_fraud": 1273,
+      "false_alerts": 1238
+    },
+    {
+      "fold": 2,
+      "training_records": 236216,
+      "scored_records": 59054,
+      "flagged_records": 2945,
+      "genuine_fraud": 1407,
+      "false_alerts": 1538
+    },
+    {
+      "fold": 3,
+      "training_records": 295270,
+      "scored_records": 59054,
+      "flagged_records": 2266,
+      "genuine_fraud": 985,
+      "false_alerts": 1281
+    },
+    {
+      "fold": 4,
+      "training_records": 354324,
+      "scored_records": 59054,
+      "flagged_records": 3268,
+      "genuine_fraud": 1482,
+      "false_alerts": 1786
+    }
+  ],
+  "elapsed_seconds": 35.77
+}

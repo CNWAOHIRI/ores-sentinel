@@ -1,0 +1,27 @@
+{
+  "status": "DEVELOPMENT_VALIDATION_ONLY",
+  "training_records": 10990,
+  "features": 387,
+  "validation_transactions": 88581,
+  "primary_alerts": 3636,
+  "primary_genuine_fraud": 1653,
+  "primary_false_alerts": 1983,
+  "primary_precision": 0.4546204620462046,
+  "secondary_roc_auc": 0.8488293873606233,
+  "secondary_average_precision": 0.8521715734151595,
+  "recommended_secondary_policy": {
+    "threshold": 0.131,
+    "retained_alerts": 2959,
+    "genuine_fraud_retained": 1572,
+    "false_alerts_retained": 1387,
+    "additional_fraud_missed": 81,
+    "fraud_retention": 0.9509981851179673,
+    "false_alert_reduction": 0.3005547150781644,
+    "precision": 0.5312605610003379,
+    "workload_reduction": 0.18619361936193624
+  },
+  "overall_fraud_recall": 0.5167652859960552,
+  "additional_missed_fraud_value": 19269.101,
+  "gross_review_cost_savings": 6770,
+  "elapsed_seconds": 7.32
+}

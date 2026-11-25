@@ -1,0 +1,9 @@
+{
+  "status": "DEVELOPMENT_ONLY",
+  "transactions": 590540,
+  "training_population": 413378,
+  "sufficient_history_records": 478990,
+  "sufficient_history_pct": 81.11,
+  "invalid_records": 0,
+  "elapsed_seconds": 1.27
+}

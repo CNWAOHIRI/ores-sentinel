@@ -1,0 +1,17 @@
+{
+  "status": "DEVELOPMENT_ONLY",
+  "transactions": 590540,
+  "conditions": 20,
+  "thresholds": {
+    "median_amount_ratio_p95": 5.303465735486682,
+    "median_amount_ratio_p99": 13.11864406779661,
+    "historical_p95_ratio_p99": 2.5934389369121806,
+    "historical_p99_ratio_p99": 1.3113433134254746,
+    "robust_deviation_p99": 10.16627932936,
+    "peer_median_ratio_p99": 13.7875,
+    "peer_robust_deviation_p99": 10.03921568627451,
+    "amount_p99": 1104.0,
+    "relative_iqr_p25": 1.0
+  },
+  "elapsed_seconds": 0.35
+}

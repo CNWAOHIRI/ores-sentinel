@@ -1,0 +1,16 @@
+{
+  "project": "ORES Sentinel V2",
+  "status": "DEVELOPMENT_COMPLETE",
+  "transactions": 590540,
+  "training_transactions": 413378,
+  "validation_transactions": 88581,
+  "historical_test_transactions": 88581,
+  "deterministic_conditions": 85,
+  "identity_conditions": 20,
+  "network_conditions": 10,
+  "enhanced_model_features": 406,
+  "llm_calls": 0,
+  "synthetic_transactions": 0,
+  "selected_architecture": "Primary_ML_F16",
+  "elapsed_seconds": 105.78
+}

@@ -1,0 +1,28 @@
+{
+  "status": "SIMULATION_ONLY",
+  "dataset": "chronological_validation",
+  "transactions": 88581,
+  "assumptions": {
+    "review_cost": 10.0,
+    "false_alert_cost": 10.0,
+    "recovery_rate": 0.7,
+    "max_alert_rate": 0.05
+  },
+  "recommended_policy": {
+    "threshold": 0.7,
+    "alerts": 3636,
+    "alert_rate": 0.0410471772,
+    "fraud_detected": 1653,
+    "fraud_missed": 1389,
+    "false_alerts": 1983,
+    "precision": 0.454620462,
+    "recall": 0.5433925049,
+    "detected_value": 273917.53,
+    "missed_value": 222990.06,
+    "review_cost": 36360.0,
+    "false_alert_cost": 19830.0,
+    "estimated_recovery": 191742.27,
+    "estimated_net_benefit": 135552.27,
+    "within_capacity": true
+  }
+}

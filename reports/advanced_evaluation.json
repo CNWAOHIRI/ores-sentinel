@@ -1,0 +1,18 @@
+{
+  "model": "advanced_xgboost",
+  "features": 386,
+  "training_seconds": 158.62,
+  "best_iteration": 434,
+  "threshold": 0.8027990460395813,
+  "roc_auc": 0.8891,
+  "average_precision": 0.502,
+  "precision": 0.5521,
+  "recall": 0.4382,
+  "f1": 0.4886,
+  "fraud_detected": 1351,
+  "fraud_missed": 1732,
+  "false_alerts": 1096,
+  "false_positive_rate": 0.0128,
+  "fraud_value_detected": 167070.28,
+  "fraud_value_missed": 302538.24
+}

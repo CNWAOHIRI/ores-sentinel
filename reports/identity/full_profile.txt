@@ -1,0 +1,177 @@
+ORES SENTINEL - IDENTITY INTELLIGENCE
+=================================================================
+Training transactions: 413,378
+
+IDENTITY AVAILABILITY
+ has_identity  transactions  fraud  fraud_rate_pct
+        False        303467 6501.0            2.14
+         True        109911 8037.0            7.31
+
+IDENTITY ATTRIBUTE COVERAGE
+    attribute  available  coverage_pct  distinct_values  present_fraud_pct  missing_fraud_pct
+        addr1     365860         88.50              318               2.51              11.25
+        addr2     365860         88.50               67               2.51              11.25
+P_emaildomain     349082         84.45               59               3.61               3.00
+R_emaildomain     103041         24.93               60               7.70               2.13
+        id_01     109911         26.59               69               7.31               2.14
+        id_02     107431         25.99            91643               7.44               2.14
+        id_03      49167         11.89               23              10.01               2.64
+        id_04      49167         11.89               15              10.01               2.64
+        id_05     104599         25.30               89               7.50               2.17
+        id_06     104599         25.30              100               7.50               2.17
+        id_07       3930          0.95               81               7.81               3.48
+        id_08       3930          0.95               93               7.81               3.48
+        id_09      56187         13.59               40               9.75               2.54
+        id_10      56187         13.59               58               9.75               2.54
+        id_11     107544         26.02              344               7.44               2.14
+        id_12     109911         26.59                2               7.31               2.14
+        id_13      95420         23.08               51               7.81               2.23
+        id_14      63758         15.42               25               4.27               3.38
+        id_15     107544         26.02                3               7.44               2.14
+        id_16      98934         23.93                2               7.27               2.33
+        id_17     106536         25.77              101               7.41               2.17
+        id_18      34023          8.23               18               8.22               3.09
+        id_19     106503         25.76              503               7.41               2.17
+        id_20     106486         25.76              365               7.41               2.17
+        id_21       3935          0.95              421               7.80               3.48
+        id_22       3939          0.95               23               7.79               3.48
+        id_23       3939          0.95                3               7.79               3.48
+        id_24       3609          0.87               10               8.06               3.48
+        id_25       3915          0.95              307               7.84               3.48
+        id_26       3933          0.95               85               7.78               3.48
+        id_27       3939          0.95                2               7.79               3.48
+        id_28     107544         26.02                2               7.44               2.14
+        id_29     107544         26.02                2               7.44               2.14
+        id_30      61790         14.95               71               4.25               3.39
+        id_31     107236         25.94              108               7.44               2.14
+        id_32      61810         14.95                4               4.27               3.39
+        id_33      57513         13.91              183               4.43               3.37
+        id_34      61859         14.96                4               4.28               3.38
+        id_35     107544         26.02                2               7.44               2.14
+        id_36     107544         26.02                2               7.44               2.14
+        id_37     107544         26.02                2               7.44               2.14
+        id_38     107544         26.02                2               7.44               2.14
+   DeviceType     107397         25.98                2               7.44               2.14
+   DeviceInfo      91362         22.10             1546               6.79               2.59
+
+ATTRIBUTE: DeviceType
+attribute_value  transactions  fraud  fraud_rate_pct
+        desktop         65963 3909.0            5.93
+         mobile         41434 4086.0            9.86
+
+ATTRIBUTE: DeviceInfo
+            attribute_value  transactions  fraud  fraud_rate_pct
+                    Windows         36668 2233.0            6.09
+                 iOS Device         16084  960.0            5.97
+                      MacOS         10191  173.0            1.70
+                Trident/7.0          6048   71.0            1.17
+                    rv:11.0          1550   62.0            4.00
+                    rv:57.0           948   98.0           10.34
+      SM-J700M Build/MMB29K           373   40.0           10.72
+      SM-G610M Build/MMB29K           308   27.0            8.77
+      SM-G531H Build/LMY48B           305   30.0            9.84
+      SM-G955U Build/NRD90M           294   20.0            6.80
+      SM-G950U Build/NRD90M           280   14.0            5.00
+                    rv:58.0           253   48.0           18.97
+      SM-G930V Build/NRD90M           240    0.0            0.00
+      SM-G935F Build/NRD90M           233   25.0           10.73
+ALE-L23 Build/HuaweiALE-L23           225   18.0            8.00
+
+ATTRIBUTE: P_emaildomain
+attribute_value  transactions  fraud  fraud_rate_pct
+      gmail.com        159214 7012.0            4.40
+      yahoo.com         70404 1665.0            2.36
+    hotmail.com         32817 1754.0            5.34
+  anonymous.com         26745  631.0            2.36
+        aol.com         19798  417.0            2.11
+    comcast.net          5736  118.0            2.06
+     icloud.com          4319  134.0            3.10
+    outlook.com          3550  316.0            8.90
+        msn.com          2964   47.0            1.59
+        att.net          2712   12.0            0.44
+       live.com          2189   78.0            3.56
+  sbcglobal.net          2149    7.0            0.33
+    verizon.net          2015   11.0            0.55
+      ymail.com          1684   38.0            2.26
+  bellsouth.net          1395   32.0            2.29
+
+ATTRIBUTE: R_emaildomain
+attribute_value  transactions  fraud  fraud_rate_pct
+      gmail.com         42668 4739.0           11.11
+    hotmail.com         20496 1556.0            7.59
+  anonymous.com         15798  453.0            2.87
+      yahoo.com          8274  455.0            5.50
+        aol.com          3065  110.0            3.59
+    outlook.com          1775  259.0           14.59
+    comcast.net          1509   21.0            1.39
+   yahoo.com.mx          1134   15.0            1.32
+     icloud.com          1035  118.0           11.40
+        msn.com           676    1.0            0.15
+       live.com           605   23.0            3.80
+    live.com.mx           555   16.0            2.88
+    verizon.net           530    0.0            0.00
+  sbcglobal.net           468    1.0            0.21
+         me.com           441    1.0            0.23
+
+ATTRIBUTE: id_30
+ attribute_value  transactions  fraud  fraud_rate_pct
+      Windows 10         15993  480.0            3.00
+       Windows 7         10807  373.0            3.45
+      iOS 11.1.2          3649  122.0            3.34
+      iOS 11.2.1          3644  177.0            4.86
+     Android 7.0          2504  130.0            5.19
+Mac OS X 10_12_6          2173   27.0            1.24
+Mac OS X 10_11_6          1992   20.0            1.00
+     Windows 8.1          1598  103.0            6.45
+Mac OS X 10_10_5          1408   24.0            1.70
+      iOS 10.3.3          1391   81.0            5.82
+Mac OS X 10_13_2          1336   21.0            1.57
+Mac OS X 10_13_1          1116   19.0            1.70
+      iOS 11.2.5          1042  123.0           11.80
+      iOS 11.2.6           944   66.0            6.99
+           Linux           836   73.0            8.73
+
+ATTRIBUTE: id_31
+        attribute_value  transactions  fraud  fraud_rate_pct
+            chrome 63.0         21816 1479.0            6.78
+     mobile safari 11.0         11029  645.0            5.85
+  mobile safari generic          8009  819.0           10.23
+    ie 11.0 for desktop          7370  135.0            1.83
+         safari generic          7208  151.0            2.09
+            chrome 62.0          7101  274.0            3.86
+            chrome 64.0          6462  602.0            9.32
+chrome 63.0 for android          5620  626.0           11.14
+           firefox 57.0          3281  175.0            5.33
+chrome 64.0 for android          3255  538.0           16.53
+         chrome generic          2688  499.0           18.56
+     mobile safari 10.0          2608  112.0            4.29
+              edge 16.0          2303   61.0            2.65
+chrome 62.0 for android          2031  159.0            7.83
+            chrome 65.0          1855  202.0           10.89
+
+ATTRIBUTE: id_33
+attribute_value  transactions  fraud  fraud_rate_pct
+      1920x1080         13392  380.0            2.84
+       1366x768          6224  390.0            6.27
+       1334x750          5288  311.0            5.88
+      2208x1242          3928  373.0            9.50
+       1440x900          3586   90.0            2.51
+      2048x1536          2958   52.0            1.76
+       1600x900          2935   59.0            2.01
+       1280x800          1787   71.0            3.97
+      2560x1600          1671   36.0            2.15
+      2560x1440          1448    8.0            0.55
+       1136x640          1443   52.0            3.60
+      2880x1800          1430   23.0            1.61
+      1680x1050          1389   23.0            1.66
+      1280x1024          1381   42.0            3.04
+      2436x1125          1010  111.0           10.99
+
+EMAIL DOMAIN CONSISTENCY
+email_relationship  transactions  fraud  fraud_rate_pct
+ INSUFFICIENT_DATA        317113 7013.0            2.21
+             MATCH         77595 7023.0            9.05
+         DIFFERENT         18670  502.0            2.69
+
+Elapsed: 1.91s
+Status: TRAINING_PROFILE_ONLY

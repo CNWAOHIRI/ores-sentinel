@@ -1,0 +1,36 @@
+[
+  {
+    "model": "logistic_regression",
+    "training_seconds": 0.49,
+    "threshold": 0.771881,
+    "roc_auc": 0.7706,
+    "average_precision": 0.1148,
+    "precision": 0.1183,
+    "recall": 0.4813,
+    "f1": 0.1899,
+    "fraud_detected": 1484,
+    "fraud_missed": 1599,
+    "false_alerts": 11063,
+    "legitimate_correct": 74435,
+    "false_positive_rate": 0.1294,
+    "fraud_value_detected": 213845.34,
+    "fraud_value_missed": 255763.18
+  },
+  {
+    "model": "xgboost",
+    "training_seconds": 1.19,
+    "threshold": 0.726918,
+    "roc_auc": 0.7312,
+    "average_precision": 0.1124,
+    "precision": 0.1429,
+    "recall": 0.2767,
+    "f1": 0.1884,
+    "fraud_detected": 853,
+    "fraud_missed": 2230,
+    "false_alerts": 5117,
+    "legitimate_correct": 80381,
+    "false_positive_rate": 0.0598,
+    "fraud_value_detected": 190378.87,
+    "fraud_value_missed": 279229.65
+  }
+]

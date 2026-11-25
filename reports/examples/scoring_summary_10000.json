@@ -1,0 +1,10 @@
+{
+  "transactions_processed": 10000,
+  "flagged_for_review": 316,
+  "passed_screening": 9684,
+  "flagged_value": 53457.72,
+  "review_threshold": 80.2799,
+  "scoring_seconds": 0.0342,
+  "average_batch_scoring_ms": 0.0034,
+  "note": "Aggregate summary only. Per-transaction rows are excluded from publication. Threshold is the original F1-selected threshold (0.8028 x 100), not the later financially optimised 0.70."
+}

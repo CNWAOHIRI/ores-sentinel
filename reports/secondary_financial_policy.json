@@ -1,0 +1,37 @@
+{
+  "status": "SIMULATION_ONLY",
+  "dataset": "chronological_validation",
+  "primary_model_net_benefit": 135552.27099999998,
+  "minimum_fraud_retention": 0.95,
+  "financially_optimised_policy": {
+    "threshold": 0.061,
+    "human_reviews": 3558,
+    "genuine_fraud_retained": 1649,
+    "false_alerts_retained": 1909,
+    "additional_fraud_missed": 4,
+    "fraud_retention": 0.9975801572897761,
+    "fraud_value_retention": 0.9968551300824011,
+    "additional_missed_value": 861.4349999999977,
+    "false_alert_reduction": 0.03731719616742309,
+    "estimated_net_benefit": 136469.26649999997,
+    "incremental_benefit": 916.99549999999
+  },
+  "unconstrained_policy_for_comparison": {
+    "threshold": 0.061,
+    "human_reviews": 3558,
+    "genuine_fraud_retained": 1649,
+    "false_alerts_retained": 1909,
+    "additional_fraud_missed": 4,
+    "fraud_retention": 0.9975801572897761,
+    "fraud_value_retention": 0.9968551300824011,
+    "additional_missed_value": 861.4349999999977,
+    "false_alert_reduction": 0.03731719616742309,
+    "estimated_net_benefit": 136469.26649999997,
+    "incremental_benefit": 916.99549999999
+  },
+  "assumptions": {
+    "review_cost": 10,
+    "false_alert_cost": 10,
+    "recovery_rate": 0.7
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "DEVELOPMENT_ONLY",
+  "selection_population": "chronological_validation",
+  "policy": {
+    "transactions": 88581,
+    "alerts": 4272,
+    "fraud_detected": 1668,
+    "false_alerts": 2604,
+    "fraud_missed": 1374,
+    "precision": 0.3904494382022472,
+    "recall": 0.5483234714003945,
+    "alert_rate": 0.04822704643207911,
+    "fraud_value_detected": 305307.69,
+    "fraud_value_missed": 191599.898,
+    "estimated_recovery": 213715.383,
+    "estimated_cost": 68760,
+    "estimated_net_benefit": 144955.383,
+    "architecture": "Primary_ML_F16",
+    "threshold": 0.7000000000000001,
+    "incremental_benefit": 9403.112000000023,
+    "within_capacity": true
+  },
+  "assumptions": {
+    "review_cost": 10,
+    "false_alert_cost": 10,
+    "recovery_rate": 0.7,
+    "maximum_alert_rate": 0.05
+  }
+}

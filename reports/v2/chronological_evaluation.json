@@ -1,0 +1,41 @@
+{
+  "status": "REUSED_HISTORICAL_TEST",
+  "selected_architecture": "Primary_ML_F16",
+  "selected_threshold": 0.7000000000000001,
+  "primary_model": {
+    "transactions": 88581,
+    "alerts": 4094,
+    "fraud_detected": 1604,
+    "false_alerts": 2490,
+    "fraud_missed": 1479,
+    "precision": 0.39179286761113824,
+    "recall": 0.5202724618877717,
+    "alert_rate": 0.04621758616407582,
+    "fraud_value_detected": 235137.632,
+    "fraud_value_missed": 234470.889,
+    "estimated_recovery": 164596.3424,
+    "estimated_cost": 65840,
+    "estimated_net_benefit": 98756.3424
+  },
+  "sentinel_v2": {
+    "transactions": 88581,
+    "alerts": 4817,
+    "fraud_detected": 1624,
+    "false_alerts": 3193,
+    "fraud_missed": 1459,
+    "precision": 0.33713929831845546,
+    "recall": 0.5267596496918586,
+    "alert_rate": 0.05437960736501055,
+    "fraud_value_detected": 269512.822,
+    "fraud_value_missed": 200095.699,
+    "estimated_recovery": 188658.97539999997,
+    "estimated_cost": 80100,
+    "estimated_net_benefit": 108558.97539999997
+  },
+  "incremental_net_benefit": 9802.632999999973,
+  "primary_roc_auc": 0.8891405422324781,
+  "enhanced_roc_auc": 0.8894239099829814,
+  "primary_average_precision": 0.5020112248528631,
+  "enhanced_average_precision": 0.49875432707129996,
+  "capacity_breach": true
+}

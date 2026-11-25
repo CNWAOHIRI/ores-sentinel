@@ -1,0 +1,52 @@
+ORES SENTINEL - DATA INTELLIGENCE REPORT
+
+=================================================================
+1. TRANSACTION PORTFOLIO
+=================================================================
+ total_transactions  fraudulent_transactions  legitimate_transactions  fraud_rate_pct  total_value  fraud_value
+             590540                  20663.0                 569877.0             3.5  79738948.74   3083844.86
+
+=================================================================
+2. FRAUD VS LEGITIMATE TRANSACTIONS
+=================================================================
+classification  transactions  average_amount  median_amount  largest_amount
+    Legitimate        569877          134.51           68.5        31937.39
+         Fraud         20663          149.24           75.0         5191.00
+
+=================================================================
+3. FRAUD BY PRODUCT CATEGORY
+=================================================================
+product  transactions  fraud_cases  fraud_rate_pct  fraud_value
+      C         68519       8008.0           11.69    391421.40
+      S         11628        686.0            5.90     43416.00
+      H         33024       1574.0            4.77    246632.00
+      R         37699       1426.0            3.78    348050.00
+      W        439670       8969.0            2.04   2054325.46
+
+=================================================================
+4. FRAUD BY CARD TYPE
+=================================================================
+      card_type  transactions  fraud_cases  fraud_rate_pct
+          debit        439938      10674.0            2.43
+         credit        148986       9950.0            6.68
+            NaN          1571         39.0            2.48
+debit or credit            30          0.0            0.00
+    charge card            15          0.0            0.00
+
+=================================================================
+5. IDENTITY DATA COVERAGE
+=================================================================
+ total_transactions  matched_identity  missing_identity  coverage_pct
+             590540            144233            446307         24.42
+
+=================================================================
+6. DATA QUALITY CHECK
+=================================================================
+ duplicate_or_missing_ids  missing_amounts  non_positive_amounts  invalid_fraud_labels
+                        0                0                     0                     0
+
+=================================================================
+7. IDENTITY TABLE QUALITY
+=================================================================
+ duplicate_or_missing_ids
+                        0
