@@ -1,0 +1,79 @@
+# ---------------------------------------------------------------
+# ORES Sentinel - publication exclusions
+# ---------------------------------------------------------------
+
+# Python / environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+.claude/
+
+# Logs and temp
+*.log
+logs/
+tmp/
+*.tmp
+
+# ---------------------------------------------------------------
+# Data: Kaggle IEEE-CIS data and anything derived at row level.
+# Must not be redistributed. See docs/DATASET.md.
+# ---------------------------------------------------------------
+data/*
+!data/README.md
+*.csv.zip
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Trained model binaries (reproducible locally, derived from Kaggle data)
+models/*
+!models/README.md
+*.joblib
+*.pkl
+*.cbm
+catboost_info/
+
+# ---------------------------------------------------------------
+# Transaction-level generated reports (contain row-level evidence,
+# transaction IDs, amounts and/or fraud labels).
+# Aggregate reports remain tracked.
+# ---------------------------------------------------------------
+reports/agent/
+reports/agent_fixed/
+reports/deterministic/
+reports/investigations/
+reports/agent_batch_results.csv
+reports/fixed_batch_results.csv
+reports/deterministic_batch_results.csv
+reports/architecture_case_comparison.csv
+reports/workflow_case_comparison.csv
+reports/workflow_audit.json
+reports/scored_transactions.json
+reports/v2/transaction_decisions.csv
+reports/v2/human_review_queue.csv
+reports/v2/operator_dashboard.html
+
+# Empty scaffolding
+infrastructure/
+notebooks/

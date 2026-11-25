@@ -1,0 +1,17 @@
+Copyright (c) 2026 Ores Tech. All rights reserved.
+
+This repository and its contents (source code, documentation, configuration
+and aggregate reports) are proprietary to Ores Tech (https://orestech.net).
+
+The repository is made available for viewing and evaluation only. No licence
+is granted to copy, modify, distribute, sublicense or use this software or
+documentation, in whole or in part, for any purpose without the prior written
+permission of Ores Tech.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IT IS A RESEARCH PROTOTYPE AND IS NOT INTENDED FOR PRODUCTION USE IN
+PAYMENT, BANKING OR FRAUD-DECISIONING SYSTEMS.
+
+Third-party data: this repository does not contain the IEEE-CIS Fraud
+Detection dataset. That dataset is subject to its own Kaggle competition
+rules and terms, which users must review and accept independently.

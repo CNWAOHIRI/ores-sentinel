@@ -1,0 +1,20 @@
+# ORES Sentinel - direct dependencies (Python 3.12)
+# Exact environment used during development: requirements-lock.txt
+#
+# macOS note: XGBoost needs OpenMP ->  brew install libomp
+
+duckdb==2.0.1
+pandas==3.1.1
+numpy==2.5.5
+pyarrow==26.0.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+catboost==1.2.10
+shap==0.54.1
+joblib==1.6.0
+
+# Experimental LLM / agent workflows only (src/agent, src/investigation)
+# Requires a local Ollama server with qwen3.5:4b pulled.
+requests==2.34.2
+langgraph==1.2.24
+langchain-core==1.8.4
