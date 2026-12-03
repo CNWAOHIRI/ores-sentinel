@@ -1,5 +1,25 @@
 # ORES Sentinel: Financial Fraud Intelligence and Deterministic Decision Research
 
+## Start here · Can a fraud team handle the extra alerts?
+
+I built and tested Sentinel internally at Ores Tech for payments teams deciding which transactions to investigate. My role was to define the review limits, compare approaches and assess what an analyst would gain from each extra alert.
+
+**Read the result without installing anything.** On 88,581 historical transactions, adding one financial rule caught 20 more frauds and sent 703 more legitimate transactions for review.
+
+| Approach | Alerts | Fraud detected | False alerts | Share sent to staff |
+|---|---:|---:|---:|---:|
+| Original model | 4,094 | 1,604 | 2,490 | 4.62% |
+| Model plus rule | 4,817 | 1,624 | 3,193 | 5.44% |
+
+With capacity for 5%, I would adjust the threshold and test again on fresh records before rollout. This sample was reused during development. All financial estimates are simulations.
+
+**Where local AI helped.** In a separate 30-alert pilot, I compared two ways of using Qwen locally through Ollama. Giving the model a fixed sequence of checks matched the autonomous agent's aggregate results and ran 1.39 times as fast. The selected scoring policy needs no language model. Neither path calls Claude.
+
+**Explore the evidence:** [Example investigation](reports/examples/deterministic_investigation_example.md) · [Historical results](reports/v2/chronological_evaluation.json) · [Local model comparison](reports/workflow_comparison.csv).
+
+**Try it in two ways.** From the repository root, run `python3 scripts/review_results.py` to inspect the saved comparison with standard Python. To rebuild the models and dashboard, follow [Installation](#installation-and-reproduction) in a fresh clone. Training replaces generated reports. Allow time for training and additional time for local inference.
+
+
 A local-first financial fraud intelligence research platform that combines
 machine learning, historical transaction intelligence, deterministic decision
 policies and experimental AI investigation workflows. It measures fraud
@@ -224,14 +244,16 @@ python3.12 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 brew install libomp            # macOS only: needed by XGBoost
 
+mkdir -p data/raw
+# Install the Kaggle CLI and sign in following https://github.com/Kaggle/kaggle-cli
 # 2. Get the data (accept the competition rules on Kaggle first)
 kaggle competitions download -c ieee-fraud-detection -p data/raw
 unzip data/raw/ieee-fraud-detection.zip -d data/raw
 
-# 3. Run the full deterministic pipeline (~10 minutes; 8 GB RAM recommended)
+# 3. Run the full deterministic pipeline (8 GB RAM recommended)
 scripts/run_pipeline.sh
 
-# 4. Optional: LLM / agent pilots
+# 4. Optional alternative to step 3: full rebuild including agent pilots. Start Ollama first.
 ollama pull qwen3.5:4b
 scripts/run_pipeline.sh --with-llm
 
