@@ -473,6 +473,7 @@ path = (
     / f"{TX_ID}_investigation.json"
 )
 
+path.parent.mkdir(parents=True, exist_ok=True)
 path.write_text(
     json.dumps(report, indent=2, default=str)
 )
